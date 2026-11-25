@@ -1,20 +1,29 @@
 # bitwig-mods-list
 
-Bitwig Studio mods for Patchbay (BML). By Marius R. An unofficial project, not affiliated with Bitwig GmbH.
+A community source list of Bitwig Studio mods, devices and themes for Patchbay (BML). By Marius R. An unofficial project, not affiliated with Bitwig GmbH.
 
 ## Install
 
 The easiest way is [Patchbay Launcher](https://github.com/arius77R/patchbay-launcher): Sources → Source list → arius77R/bitwig-mods-list → "Add to active", then the Mods tab.
 
-Without the launcher: download the ZIP from [Releases](https://github.com/arius77R/bitwig-mods-list/releases) and add it in Patchbay through Mods → Add Mod…
+For manual installation, follow the instructions in the individual source repositories below.
 
-## Mods
+## Sources
 
-| Mod | Download |
-|---|---|
-| — | The first mods are coming soon. |
+| Type | Repository | Description |
+|---|---|---|
+| Mods | [shaboogen-dev/Mods](https://github.com/shaboogen-dev/Mods) | Mods by shaboogen, the author of Patchbay. |
+| Mods | [polarity/bitwig-mods](https://github.com/polarity/bitwig-mods) | Mods by Polarity. |
+| Devices | [polarity/bitwig-devices](https://github.com/polarity/bitwig-devices) | Audio FX, instruments, note FX and modulators by Polarity. |
+| Themes | [csabacsaba/bw6themes](https://github.com/csabacsaba/bw6themes) | Colour themes for Bitwig 6. |
+| Mods | [cimmmusic/bitwig-mods](https://github.com/cimmmusic/bitwig-mods) | Mixer mods by cimmmusic: pin channels, VU meter, VCA faders, mini views and more. |
+| Devices | [cimmmusic/bitwig-devices](https://github.com/cimmmusic/bitwig-devices) | Devices by cimmmusic. |
+| Mods | [noctaur-dev/noctweaks](https://github.com/noctaur-dev/noctweaks) | Mods by noctaur-dev. |
+| Mods | [bo3k/bo-bitwig](https://github.com/bo3k/bo-bitwig) | Mods by bo3k. |
+| Devices | [bo3k/bo-bitwig](https://github.com/bo3k/bo-bitwig) | Devices by bo3k. |
 
 ## How the repository is laid out
 
-Each mod has a folder `<mod-id>/` with its `mod.json`, and its package `<mod-id>-<version>.zip` in Releases.
-The repository follows the [Patchbay Launcher publishing rules](https://github.com/arius77R/patchbay-launcher/blob/main/docs/PUBLISHING.md).
+[sources.json](sources.json) is the authoritative source list, with a `group`, `repo` and `note` for each entry. The table above mirrors that list. Mods, devices and themes are maintained in the linked repositories.
+
+For source publishing requirements, see the [Patchbay Launcher publishing rules](https://github.com/arius77R/patchbay-launcher/blob/main/docs/PUBLISHING.md).
