@@ -21,6 +21,7 @@ For manual installation, follow the instructions in the individual source reposi
 | Mods | [noctaur-dev/noctweaks](https://github.com/noctaur-dev/noctweaks) | Mods by noctaur-dev. |
 | Mods | [bo3k/bo-bitwig](https://github.com/bo3k/bo-bitwig) | Mods by bo3k. |
 | Devices | [bo3k/bo-bitwig](https://github.com/bo3k/bo-bitwig) | Devices by bo3k. |
+| Devices | [fchorney/sp-bitwig-devices](https://github.com/fchorney/sp-bitwig-devices) | Devices by fchorney. |
 
 ## How the repository is laid out
 

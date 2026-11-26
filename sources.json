@@ -8,6 +8,7 @@
     { "group": "devices", "repo": "cimmmusic/bitwig-devices", "note": "Devices by cimmmusic! " },
     { "group": "mods", "repo": "noctaur-dev/noctweaks", "note": "Mods by noctaur-dev" },
     { "group": "mods", "repo": "bo3k/bo-bitwig", "note": "Mods by bo3k" },
-    { "group": "devices", "repo": "bo3k/bo-bitwig", "note": "Devices by bo3k" }
+    { "group": "devices", "repo": "bo3k/bo-bitwig", "note": "Devices by bo3k" },
+    { "group": "devices", "repo": "fchorney/sp-bitwig-devices", "note": "Devices by fchorney" }
   ]
 }
