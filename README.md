@@ -24,6 +24,7 @@ For manual installation, follow the instructions in the individual source reposi
 | Devices | [fchorney/sp-bitwig-devices](https://github.com/fchorney/sp-bitwig-devices) | Devices by fchorney. |
 | Mods | [fchorney/sp-bitwig-mods](https://github.com/fchorney/sp-bitwig-mods) | Mods by fchorney. |
 | Mods | [fatyzzz/fatyzzz-tools](https://github.com/fatyzzz/fatyzzz-tools) | Mods by fatyzzz: Beats+ Slice, audio quantize, transients, tempo and MP3 gap trim, default track preset, trackpad gestures. |
+| Mods | [arius77R/bitwig-mods](https://github.com/arius77R/bitwig-mods) | Mods by MariusR: Rack View. |
 
 ## How the repository is laid out
 
