@@ -11,6 +11,7 @@
     { "group": "devices", "repo": "bo3k/bo-bitwig", "note": "Devices by bo3k" },
     { "group": "devices", "repo": "fchorney/sp-bitwig-devices", "note": "Devices by fchorney" },
     { "group": "mods", "repo": "fchorney/sp-bitwig-mods", "note": "Mods by fchorney" },
-    { "group": "mods", "repo": "fatyzzz/fatyzzz-tools", "note": "Mods by fatyzzz: Beats+ Slice, audio quantize, transients, tempo and MP3 gap trim, default track preset, trackpad gestures" }
+    { "group": "mods", "repo": "fatyzzz/fatyzzz-tools", "note": "Mods by fatyzzz: ... trackpad gestures" },
+    { "group": "mods", "repo": "arius77R/bitwig-mods", "note": "Mods by MariusR: Rack View" }
   ]
 }
